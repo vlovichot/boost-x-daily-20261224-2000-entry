@@ -1,5 +1,5 @@
 // Entry program for the 2026-12-24 Boost X Daily round.
-// It sanity-checks POSTS.json, then mirrors it into the output folder.
+// It sanity-checks POSTS.json (1-4 ascending @sjwlowic links), then mirrors it out.
 import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
