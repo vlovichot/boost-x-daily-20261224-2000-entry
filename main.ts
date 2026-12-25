@@ -46,4 +46,4 @@ for (const entry of entries) {
 
 mkdirSync(destination, { recursive: true });
 copyFileSync(manifestPath, join(destination, "POSTS.json"));
-console.log(`validated ${entries.length} posts; copy placed in ${destination}`);
+console.log(`validated ${entries.length} posts; POSTS.json copied to ${destination}`);
